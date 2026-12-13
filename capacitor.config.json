@@ -1,0 +1,7 @@
+{
+  "appId": "com.levelnightmare.game",
+  "appName": "Level Nightmare",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "backgroundColor": "#0b0a14"
+}
